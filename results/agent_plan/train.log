@@ -1,0 +1,11 @@
+
+Fetching 2 files:  50%|█████     | 1/2 [10:39<10:39, 639.99s/it]
+Fetching 2 files: 100%|██████████| 2/2 [12:29<00:00, 374.58s/it]
+Fetching 2 files: 100%|██████████| 2/2 [12:29<00:00, 374.58s/it]
+
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+0/40 success 0 0.0 min
+10/40 success 0 0.0 min
+20/40 success 0 0.1 min
+30/40 success 0 0.2 min
+RESULT agent_plan: task_success=0.0 status=ok 

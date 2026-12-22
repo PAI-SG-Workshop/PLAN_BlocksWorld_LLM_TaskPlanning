@@ -1,0 +1,18 @@
+
+Fetching 4 files:  25%|██▌       | 1/4 [26:02<1:18:08, 1562.88s/it]
+Fetching 4 files:  50%|█████     | 2/4 [26:06<26:06, 783.10s/it]   
+Fetching 4 files:  75%|███████▌  | 3/4 [26:10<08:43, 523.58s/it]
+Fetching 4 files: 100%|██████████| 4/4 [32:32<00:00, 488.09s/it]
+Fetching 4 files: 100%|██████████| 4/4 [32:32<00:00, 488.09s/it]
+
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:10,  3.36s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:08<00:09,  4.63s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:14<00:05,  5.10s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:19<00:00,  5.06s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:19<00:00,  4.88s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+0/40 success 0 0.0 min
+10/40 success 0 0.1 min
+20/40 success 0 0.2 min
+30/40 success 1 0.3 min
+RESULT agent7b_plan: task_success=0.025 status=ok 

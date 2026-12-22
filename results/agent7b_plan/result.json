@@ -1,0 +1,82 @@
+{
+  "model": "agent7b_plan",
+  "group": "AGENT",
+  "stage": "S-run",
+  "metric": "task_success",
+  "value": 0.025,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.135
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-18 12:19:49",
+  "extra": {
+    "item": "LLM_Task_Planning",
+    "llm": "Qwen/Qwen2.5-7B-Instruct",
+    "tasks": 40,
+    "random_success": 0.085,
+    "parse_rate": 1.0,
+    "mean_optimal_len": 3.65,
+    "min_per_task": 0.011,
+    "four_bit": true,
+    "transcripts": [
+      {
+        "prompt_tail": "urrent scene: B on D on E on C on A on table.\nGoal scene: A on D on B on table; E on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move E C\nmove D E\nmove A D\nmove B table\nmove A E\nmove D C"
+      },
+      {
+        "prompt_tail": " the table.)\n\nNow. Current scene: B on table; A on C on table.\nGoal scene: C on A on B on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move C B\nmove A B\nmove B table\nmove C A\nmove B table"
+      },
+      {
+        "prompt_tail": ". Current scene: A on table; D on C on B on table.\nGoal scene: B on A on table; D on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move D B\nmove C B\nmove D table\nmove B A\nmove D C"
+      },
+      {
+        "prompt_tail": "nt scene: C on B on D on A on table.\nGoal scene: A on table; B on table; C on table; D on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move C B\nmove B D\nmove D A\nmove A table"
+      },
+      {
+        "prompt_tail": "ble.)\n\nNow. Current scene: C on A on table; B on table.\nGoal scene: A on B on table; C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move C A\nmove A table\nmove B A\nmove C table\nmove A B"
+      },
+      {
+        "prompt_tail": "Y is on the table.)\n\nNow. Current scene: A on C on B on table.\nGoal scene: C on B on A on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move A C\nmove C B\nmove B table\nmove A B"
+      },
+      {
+        "prompt_tail": "A on table; C on B on table; D on table; E on table.\nGoal scene: D on B on E on A on C on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move D B\nmove C E\nmove D E\nmove A C\nmove D table\nmove A E"
+      },
+      {
+        "prompt_tail": "nt scene: B on A on table; C on table; D on table.\nGoal scene: C on A on table; B on D on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move B table  \nmove C A  \nmove D A  \nmove B D"
+      },
+      {
+        "prompt_tail": "A on B on table; C on table; E on D on table.\nGoal scene: E on A on C on table; B on D on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move B table\nmove A B\nmove C A\nmove E C\nmove D table\nmove A C\nmove B D"
+      },
+      {
+        "prompt_tail": "Y is on the table.)\n\nNow. Current scene: B on A on C on table.\nGoal scene: C on A on B on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move B table  \nmove A C  \nmove B C  \nmove C table  \nmove A table  \nmove C A  \nmove B table"
+      },
+      {
+        "prompt_tail": "on A on table; B on E on table.\nGoal scene: A on table; B on C on table; D on table; E on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move B C\nmove E C\nmove A table\nmove D table"
+      },
+      {
+        "prompt_tail": "A on table; E on D on C on B on table.\nGoal scene: C on E on A on table; B on table; D on table.\nOnly a block with nothing on it can be moved, onto the table or onto another clear block.\nWrite the shortest plan, one line per step, exactly in the form: move X Y (Y is a block or table). No other text.",
+        "answer": "move B table\nmove D B\nmove C D\nmove A C\nmove B table\nmove E A\nmove C E"
+      }
+    ],
+    "prompt": "v2: one worked example + scene notation note",
+    "peak_vram_gb": 5.82,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.558,
+  "end": "2026-12-18 12:53:18"
+}
